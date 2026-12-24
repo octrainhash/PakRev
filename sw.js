@@ -1,4 +1,4 @@
-const CACHE = 'pakrev-v202612241931';
+const CACHE = 'pakrev-v202612241945';
 const CORE = ['./', './index.html', './manifest.webmanifest', './favicon.png', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE.map(u => new Request(u, {cache: 'reload'})))).then(() => self.skipWaiting())); });
 const APP = CACHE.split('-')[0] + '-'; // old copies of this app only
